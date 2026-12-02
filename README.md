@@ -1,35 +1,60 @@
-# Hi, I'm Christopher Mitchell
+# Hi, I'm Christopher Mitchell 👋
 
-### Senior Full-Stack Software Engineer
+### Senior Full-Stack Software Engineer | Backend & Cloud-Native Development
 
-I'm a software engineer with 10+ years of experience building web applications, backend services, APIs, and cloud-based systems.
+I’m a software engineer with 10+ years of experience building web applications, APIs, and cloud-connected services. My work spans frontend and backend engineering, database design, automation, and production troubleshooting. Since **June 2025**, I’ve been working as a **full-time freelance software engineer**, including hands-on projects involving **AI assistants, agent integrations, and Web3**.
 
-My background includes enterprise software development, financial technology, cloud services, and client-focused engineering. Since June 2025, I've been working as a full-time freelance software engineer.
+I enjoy turning complex requirements into maintainable products, making sensible trade-offs, and testing what I build.
 
-**Core Technologies**
+## 🛠️ Technologies I work with
 
-- **Frontend:** React, TypeScript, JavaScript, Angular, Next.js
-- **Backend:** Node.js, Express, Python, Django, FastAPI, C#/.NET
-- **Databases:** PostgreSQL, MySQL, SQL Server, MongoDB
-- **Cloud & DevOps:** AWS, Docker, Kubernetes deployments, Terraform, CI/CD
-- **Engineering:** REST APIs, microservices, automated testing, secure application development
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | React, TypeScript, JavaScript, Next.js, Angular, HTML, CSS |
+| **Backend** | Node.js, Express, Python, FastAPI, Django, C#/.NET, REST APIs |
+| **Data** | PostgreSQL, MySQL, SQL Server, MongoDB |
+| **Cloud & delivery** | AWS, Docker, Kubernetes application deployments, Terraform, GitHub Actions, CI/CD |
+| **AI integration** | LLM APIs, tool calling, Model Context Protocol (MCP), AI-assisted development |
+| **Web3** | Ethereum, Solidity, wallet integration, wagmi, viem, Hardhat |
 
-## Featured Projects
+## 🚀 Featured projects
 
-### Assistant Storefront
+### [Assistant Storefront](https://github.com/cmlabs99-bit/assistant-storefront)
 
-A full-stack e-commerce demonstration with a React frontend, Express backend, PostgreSQL database, and Model Context Protocol integration.
+An **AI-assistant-enabled e-commerce demo** that connects a conventional shopping interface with programmable agent tools.
 
-[Source Code](https://github.com/cmlabs99-bit/assistant-storefront) | [Live Demo](https://assistant-storefr.web.app/)
+- **React + TypeScript** storefront with catalog, cart, and checkout flows.
+- **Express + PostgreSQL** API with request validation and an idempotent checkout design.
+- **MCP server** exposing bounded storefront actions to AI-capable clients.
+- Shared schemas and automated testing to keep API and client contracts aligned.
 
-### Wallet Insights
+**[Explore source](https://github.com/cmlabs99-bit/assistant-storefront)** · **[Open demo](https://assistant-storefr.web.app/)**
 
-A Web3 analytics sample integrating a React dashboard, Python/FastAPI backend, LLM-assisted analysis, and Solidity smart contracts.
+> Demo application: no real payments are processed. The hosted API may need time to wake up after inactivity.
 
-[Source Code](https://github.com/cmlabs99-bit/wallet-insights)
+### [Wallet Insights](https://github.com/cmlabs99-bit/wallet-insights)
 
-## Connect
+A **Web3 and AI integration sample** for reviewing wallet activity and recording a verifiable fingerprint of an AI-generated report.
 
-[LinkedIn](https://www.linkedin.com/in/christopher-mitchell-7aba65388/)
+- **React + TypeScript + wagmi/viem** dashboard and browser-wallet connectivity.
+- **Python + FastAPI** service for wallet data retrieval and structured LLM-assisted analysis.
+- **Solidity** hash registry and Hardhat-based contract workflow.
+- Privacy-conscious design: report text is not stored on-chain, and signing happens in the user's wallet.
 
-I'm interested in senior full-stack, backend, and cloud-focused software engineering opportunities.
+**[Explore source and setup](https://github.com/cmlabs99-bit/wallet-insights)**
+
+> This is a demonstration project, not a security-audited financial product.
+
+## 🔍 What I'm focused on
+
+- **Full-stack product delivery:** accessible web experiences, well-defined APIs, reliable data flows.
+- **Backend architecture:** maintainable services, validation, testing, and performance tuning.
+- **Cloud-native engineering:** containerized workloads, deployment automation, and production observability.
+- **Practical AI and Web3 integration:** connecting emerging technologies to usable applications without overstating what has been deployed or verified.
+
+## 🤝 Connect
+
+- **LinkedIn:** [Christopher Mitchell](https://www.linkedin.com/in/christopher-mitchell-7aba65388/)
+- **GitHub:** [@cmlabs99-bit](https://github.com/cmlabs99-bit)
+
+I'm open to conversations about **senior full-stack, backend, and cloud-focused software engineering** projects.
