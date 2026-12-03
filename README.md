@@ -1,10 +1,22 @@
 # Hi, I'm Christopher Mitchell 👋
 
-### Senior Full-Stack Software Engineer | Backend & Cloud-Native Development
+### Senior Full-Stack Software Engineer | Backend, Cloud & AI Integration
 
-I’m a software engineer with 10+ years of experience building web applications, APIs, and cloud-connected services. My work spans frontend and backend engineering, database design, browser and Google Workspace automation, cloud deployments, CMS-based websites, and production troubleshooting. Since **June 2025**, I’ve been working as a **full-time freelance software engineer**, including hands-on projects involving **AI assistants, agent integrations, and Web3**.
+I'm a **Senior Full-Stack Software Engineer with 10+ years of professional experience** designing, developing, and delivering scalable web applications, backend services, and cloud-connected systems.
 
-I enjoy turning complex requirements into maintainable products, making sensible trade-offs, and testing what I build.
+My core expertise includes **React, Next.js, TypeScript, Node.js, Python, C#/.NET, PostgreSQL, and AWS**. I work across the full development lifecycle—from understanding requirements and designing architecture to implementation, testing, deployment, and troubleshooting.
+
+Since June 2025, I've focused on independent software engineering work, including **AI-powered application integrations, Model Context Protocol (MCP), workflow automation, and Web3 technologies**.
+
+### What I bring to engineering teams
+
+- **End-to-end ownership:** Frontend, backend, API design, database integration, testing, and deployment.
+- **Backend engineering:** REST APIs, distributed services, database-backed applications, validation, and performance optimization.
+- **Cloud delivery:** AWS, Docker, Kubernetes application deployments, Terraform, CI/CD, and cloud-based hosting.
+- **AI integration:** LLM APIs, structured tool calling, MCP servers, and automation workflows.
+- **Engineering quality:** Maintainable architecture, automated tests, code review, troubleshooting, and clear technical documentation.
+
+I'm interested in solving practical engineering problems and building software that is reliable, maintainable, and useful.
 
 ## 🛠️ Technologies I work with
 
@@ -23,16 +35,23 @@ I enjoy turning complex requirements into maintainable products, making sensible
 
 ### [Assistant Storefront](https://github.com/cmlabs99-bit/assistant-storefront)
 
-An **AI-assistant-enabled e-commerce demo** that connects a conventional shopping interface with programmable agent tools.
+**Full-Stack E-Commerce Application with AI Assistant Integration**
 
-- **React + TypeScript** storefront with catalog, cart, and checkout flows.
-- **Express + PostgreSQL** API with request validation and an idempotent checkout design.
-- **MCP server** exposing bounded storefront actions to AI-capable clients.
-- Shared schemas and automated testing to keep API and client contracts aligned.
+**Stack:** React, TypeScript, Node.js, Express, Supabase PostgreSQL, MCP, Vitest, GitHub Actions, Firebase, Render
 
-**[Explore source](https://github.com/cmlabs99-bit/assistant-storefront)** · **[Open demo](https://assistant-storefr.web.app/)**
+A deployed e-commerce demonstration that combines a conventional shopping application with an MCP server exposing structured tools for AI-assisted shopping workflows.
 
-> Demo application: no real payments are processed. The hosted API may need time to wake up after inactivity.
+**Engineering highlights:**
+- Developed REST APIs for product discovery, cart management, checkout, and protected order retrieval.
+- Integrated Supabase PostgreSQL with backend data access and checkout idempotency.
+- Built an MCP server enabling AI clients to search products, manage carts, and create or retrieve orders through controlled API operations.
+- Implemented request validation, rate limiting, shared TypeScript schemas, and automated tests.
+- Verified 24 passing automated tests and resolved all npm-audit-reported dependency vulnerabilities during project testing.
+- Configured GitHub Actions CI and deployed the frontend and backend using Firebase Hosting and Render.
+
+**[Source Code](https://github.com/cmlabs99-bit/assistant-storefront)** | **[Live Demo](https://assistant-storefr.web.app/)**
+
+*Portfolio demonstration; no real payments are processed.*
 
 ### [Wallet Insights](https://github.com/cmlabs99-bit/wallet-insights)
 
