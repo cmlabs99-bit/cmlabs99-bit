@@ -79,5 +79,6 @@ A **Web3 and AI integration sample** for reviewing wallet activity and recording
 
 - **LinkedIn:** [Christopher Mitchell](https://www.linkedin.com/in/christopher-mitchell-7aba65388/)
 - **GitHub:** [@cmlabs99-bit](https://github.com/cmlabs99-bit)
+- **Email:** [cmlabs99@gmail.com](mailto:cmlabs99@gmail.com)
 
 I'm open to conversations about **senior full-stack, backend, and cloud-focused software engineering** projects.
